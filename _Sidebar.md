@@ -5,4 +5,4 @@
 * [[Adding Machine Accounts]]  
 
 ## **DNS - Dynamic updates** 
-* [[Adding Records]]  
+* [[Adding DNS Records]]  
