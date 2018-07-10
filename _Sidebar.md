@@ -4,5 +4,9 @@
 ## **MachineAccountQuota**  
 * [[Adding Machine Accounts]]  
 
-## **DNS - Dynamic updates** 
+## **DNS - ADIDNS** 
+* [[Adding ADIDNS Records]]  
+* [[Deleting ADIDNS Records]]  
+
+## **DNS - Dynamic Updates** 
 * [[Adding DNS Records]]  
