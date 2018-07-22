@@ -13,4 +13,4 @@ There are three functions capable of adding records to ADIDNS:
 3. Set-ADIDNSNodeAttribute - This function, in combination with New-DNSRecordArray, can create a valid DNS record from an existing node. The dnsRecord attribute value can either be overwritten or, in the case of multi-record nodes, appended.
 
 * Append a dnsRecord attribute value for an A record.  
-`Set-ADIDNSNodeAttribute -Node test -DNSRecord (New-DNSRecordArray -DNSData 182.168.0.10) -Append` 
+`Set-ADIDNSNodeAttribute -Node test -DNSRecord (New-DNSRecordArray -Data 192.168.0.10) -Append` 
