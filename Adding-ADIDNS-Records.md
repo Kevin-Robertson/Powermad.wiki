@@ -1,6 +1,6 @@
 There are three functions capable of adding records to ADIDNS:  
 
-1. New-ADIDNSNode - This function grabs the current SOA serial number, generates a valid dnsRecord value, and adds a dnsNode through LDAP. This function can only be used if a node with a matching name does not already exist.  
+1. New-ADIDNSNode - This function grabs the current SOA serial number, generates a valid dnsRecord value, and adds a dnsNode through LDAP. This function can only be used if a node with a matching name does not already exist. New-ADIDNSNode calls New-ADIDNSRecordArray to create a byte array to populate the [dnsRecord](https://msdn.microsoft.com/en-us/library/cc448821.aspx) attribute. New-ADIDNSRecordArray calls New-SOASerialNumberArray in order to generate an SOA serial number byte array for the dnsRecord array. By default, New-SOASerialNumberArray will attempt to connect to a DC on TCP 53 to pull the current SOA serial number. A serial number can also be specified manually.
 
 * Add a wildcard record to a ADIDNS zone and tombstones the node.  
 `New-ADIDNSNode -Node * -Tombstone`  
